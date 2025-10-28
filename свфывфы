@@ -1,0 +1,19 @@
+#include <iostream>
+
+int main() {
+    setlocale(LC_ALL, "RU");
+int gith = 43;
+int a, b;
+// peremena
+std::cout << "введи a английскую:";
+std::cin >>a
+std::cout "введи английскую b:";
+std::cin >>b
+std::cout " a: " << a << ". b: " <<b; 
+std::cout << gith << std::endl;
+// tip dannih
+short num1 = 7; // 2 byte / 32k do 32k
+int num2 = 8; // 4 byte / -2b - 2b
+long num2 = 8; // 8 byte
+  return 0;
+}
